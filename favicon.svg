@@ -1,4 +1,1 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64">
-  <rect x="2" y="2" width="60" height="60" rx="16" fill="#0a0f0d" stroke="#1c261f" stroke-width="1.5"/>
-  <text x="32" y="42" text-anchor="middle" font-family="'JetBrains Mono', ui-monospace, monospace" font-weight="700" font-size="24" letter-spacing="-1" fill="#34ff9c">RM</text>
-</svg>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64"><rect width="64" height="64" rx="14" fill="#232323"/><g transform="translate(4 14) scale(.2333)"><path d="M46 34 L18 60 L46 86" fill="none" stroke="#ff7a45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M194 34 L222 60 L194 86" fill="none" stroke="#ff7a45" stroke-width="12" stroke-linecap="round" stroke-linejoin="round"/><path d="M176 30 L160 90" fill="none" stroke="#ff7a45" stroke-width="12" stroke-linecap="round"/><text x="102" y="78" text-anchor="middle" font-family="JetBrains Mono, Menlo, monospace" font-weight="700" font-size="50" fill="#f2ede3" letter-spacing="-2">RM</text></g></svg>
